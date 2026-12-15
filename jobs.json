@@ -3061,5 +3061,82 @@
     "date_seen": "2026-12-12",
     "salary": null,
     "notes": "Trafigura opened a full-time US Trader role in its Houston office. Applications close January 11, 2027. Subscribe to Direct Consideration to get the urgent roles, recruiter intel, events, and opportunities worth knowing about as they happen. Know someone prepping for recruiting season? Forward this newsletter"
+  },
+  {
+    "company": "Asana",
+    "position": "Asana Summer 2027 SWE Internship",
+    "location": "Vancouver, BC",
+    "apply_url": "https://asana.com/jobs/apply/8443370?utm_source=zero2sudo",
+    "type": "internship",
+    "source": "https://directconsideration.com/p/direct-consideration-050",
+    "date_seen": "2026-12-15",
+    "salary": null,
+    "notes": "Asana posted a Software Engineer Intern role in Vancouver, BC for its Summer 2027 Engineering Internship Program."
+  },
+  {
+    "company": "Smartsheet",
+    "position": "Smartsheet SWE Internship",
+    "location": "Bellevue, WA",
+    "apply_url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930?utm_source=zero2sudo",
+    "type": "internship",
+    "source": "https://directconsideration.com/p/direct-consideration-050",
+    "date_seen": "2026-12-15",
+    "salary": null,
+    "notes": "Smartsheet posted a Software Engineering Internship on its Resource Management Team, based in Bellevue, WA."
+  },
+  {
+    "company": "Disney",
+    "position": "Disney Summer 2027 Product Management Internship",
+    "location": "Orlando, Florida, and Celebration, Florida",
+    "apply_url": "https://www.disneycareers.com/en/job/orlando/product-management-intern-summer-2027/391/104489701280?utm_source=zero2sudo",
+    "type": "internship",
+    "source": "https://directconsideration.com/p/direct-consideration-050",
+    "date_seen": "2026-12-15",
+    "salary": null,
+    "notes": "Disney posted a Product Management Intern role for Summer 2027, based in Orlando, Florida, and Celebration, Florida."
+  },
+  {
+    "company": "Amazon",
+    "position": "Amazon Summer 2027 ASIC Engineer Internship",
+    "location": "Austin, TX",
+    "apply_url": "https://atoz.amazon/en-us/jobs/job/10626600?utm_source=zero2sudo",
+    "type": "internship",
+    "source": "https://directconsideration.com/p/direct-consideration-050",
+    "date_seen": "2026-12-15",
+    "salary": null,
+    "notes": "Amazon posted an Application-Specific Integrated Circuit (ASIC) Engineer Intern role for Summer 2027 on Project Leo. It's based in Austin, TX with 3 other locations."
+  },
+  {
+    "company": "Akuna",
+    "position": "Akuna Capital Summer 2027 Quant Internship",
+    "location": "Chicago",
+    "apply_url": "https://akunacapital.com/careers/job/8021481/utm_source=zero2sudo/",
+    "type": "internship",
+    "source": "https://directconsideration.com/p/direct-consideration-050",
+    "date_seen": "2026-12-15",
+    "salary": null,
+    "notes": "(All) Akuna Capital posted a Quantitative Development & Strategy Intern role for Summer 2027 in Chicago."
+  },
+  {
+    "company": "Amazon",
+    "position": "Amazon 2027 Systems Development Engineer Role",
+    "location": "Seattle, WA",
+    "apply_url": "https://atoz.amazon/en-us/jobs/job/10627336?utm_source=zero2sudo",
+    "type": "new_grad",
+    "source": "https://directconsideration.com/p/direct-consideration-050",
+    "date_seen": "2026-12-15",
+    "salary": null,
+    "notes": "Amazon posted Systems Development Engineer, Early Career 2027 (US), full time, in Seattle, WA with one other location."
+  },
+  {
+    "company": "SpaceX",
+    "position": "SpaceX Software Engineer Role",
+    "location": "Hawthorne, CA",
+    "apply_url": "https://job-boards.greenhouse.io/spacex/jobs/8743440002?utm_source=zero2sudo",
+    "type": "new_grad",
+    "source": "https://directconsideration.com/p/direct-consideration-050",
+    "date_seen": "2026-12-15",
+    "salary": null,
+    "notes": "SpaceX posted a New Graduate Engineer, Software (Starshield) role in Hawthorne, CA. Watchlist"
   }
 ]
