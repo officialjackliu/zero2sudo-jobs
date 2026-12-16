@@ -3138,5 +3138,49 @@
     "date_seen": "2026-12-15",
     "salary": null,
     "notes": "SpaceX posted a New Graduate Engineer, Software (Starshield) role in Hawthorne, CA. Watchlist"
+  },
+  {
+    "company": "Databricks",
+    "position": "Databricks AI Forward Deployed Engineers",
+    "location": "the United States",
+    "apply_url": "https://www.databricks.com/company/careers/professional-services-operations/ai-engineer--forward-deployed-engineering-ai-fde-8410762002",
+    "type": "internship",
+    "source": "https://directconsideration.com/p/direct-consideration-051",
+    "date_seen": "2026-12-16",
+    "salary": null,
+    "notes": "Databricks posted an AI Engineer, Forward Deployed Engineering (AI FDE) role, open to all levels in the United States."
+  },
+  {
+    "company": "FootLocker",
+    "position": "FootLocker",
+    "location": "New York, New York",
+    "apply_url": "https://careers.footlocker.com/jobs/75798?lang=en-us&previousLocale=en-US",
+    "type": "internship",
+    "source": "https://directconsideration.com/p/direct-consideration-051",
+    "date_seen": "2026-12-16",
+    "salary": null,
+    "notes": "Foot Locker is hiring for a Technology, iOS Mobile Engineering Intern role based in New York, New York."
+  },
+  {
+    "company": "Salesforce",
+    "position": "Salesforce Summer 2027 AI Builder Internship",
+    "location": "Intern, AI",
+    "apply_url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Summer-2027-Intern---AI-Builder_JR372300-1",
+    "type": "internship",
+    "source": "https://directconsideration.com/p/direct-consideration-051",
+    "date_seen": "2026-12-16",
+    "salary": null,
+    "notes": "Salesforce posted a Summer 2027 Intern, AI Builder role in New York, with a flexible office arrangement. Applications close December 28, 2026."
+  },
+  {
+    "company": "Figure",
+    "position": "Figure Systems Integration Engineer Internship",
+    "location": "San Jose, CA",
+    "apply_url": "https://job-boards.greenhouse.io/figureai/jobs/4736285006",
+    "type": "internship",
+    "source": "https://directconsideration.com/p/direct-consideration-051",
+    "date_seen": "2026-12-16",
+    "salary": null,
+    "notes": "Cohort: BS / MS Internship Figure posted a Systems Integration Engineer Intern role in San Jose, CA. Subscribe to Direct Consideration to get the urgent roles, recruiter intel, events, and opportunities worth knowing about as they happen. Know someone prepping for recruiting season? Forward this newsletter"
   }
 ]
