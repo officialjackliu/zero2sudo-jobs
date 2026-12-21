@@ -3358,5 +3358,115 @@
     "date_seen": "2026-12-18",
     "salary": null,
     "notes": "Twitch has a new Software Engineer I, Creator Monetization role open in San Francisco, CA. Watchlist"
+  },
+  {
+    "company": "Tesla",
+    "position": "Tesla Summer 2027 SWE Internship",
+    "location": "Palo Alto, California",
+    "apply_url": "https://www.tesla.com/careers/search/job/293239",
+    "type": "internship",
+    "source": "https://directconsideration.com/p/direct-consideration-055",
+    "date_seen": "2026-12-21",
+    "salary": null,
+    "notes": "Tesla posted a Software Engineer internship on the Service Engineering Toolbox Team in Palo Alto, California."
+  },
+  {
+    "company": "eBay",
+    "position": "eBay SWE Internship",
+    "location": "San Jose, CA; Portland, OR; Austin, TX; New York, NY",
+    "apply_url": "https://app.ripplematch.com/v2/public/job/07798918",
+    "type": "internship",
+    "source": "https://directconsideration.com/p/direct-consideration-055",
+    "date_seen": "2026-12-21",
+    "salary": null,
+    "notes": "Cohort: BS / MS Internship eBay has a Software Engineering internship, based in San Jose, CA, Portland, OR, Austin, TX, and New York, NY. Application closes on December 31, 2026."
+  },
+  {
+    "company": "Disney",
+    "position": "Disney AI Software Engineering Internship",
+    "location": "Orlando, Florida",
+    "apply_url": "https://www.disneycareers.com/en/job/orlando/ai-software-engineering-intern-orlando-fl-summer-2027/391/104766673776",
+    "type": "internship",
+    "source": "https://directconsideration.com/p/direct-consideration-055",
+    "date_seen": "2026-12-21",
+    "salary": null,
+    "notes": "Disney Experiences posted an AI Software Engineering Intern role for Summer 2027 in Orlando, Florida."
+  },
+  {
+    "company": "Tesla",
+    "position": "Tesla ML Software Engineering Internship",
+    "location": "Bellevue, Washington",
+    "apply_url": "https://www.tesla.com/careers/search/job/293242",
+    "type": "internship",
+    "source": "https://directconsideration.com/p/direct-consideration-055",
+    "date_seen": "2026-12-21",
+    "salary": null,
+    "notes": "Tesla posted a Machine Learning Software Engineer internship on its Information Security team for Summer 2027, based in Bellevue, Washington."
+  },
+  {
+    "company": "Red Bull New York",
+    "position": "Red Bull New York",
+    "location": "Harrison, New Jersey",
+    "apply_url": "https://jobs.smartrecruiters.com/RedBull/744000167524309",
+    "type": "internship",
+    "source": "https://directconsideration.com/p/direct-consideration-055",
+    "date_seen": "2026-12-21",
+    "salary": null,
+    "notes": "(All) Red Bull New York posted a Summer 2027 Data Analytics & CRM internship in Harrison, New Jersey."
+  },
+  {
+    "company": "Salesforce",
+    "position": "Salesforce Summer 2027 Product & Program Management Internship",
+    "location": "San Francisco and New York, listed as full time",
+    "apply_url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808",
+    "type": "internship",
+    "source": "https://directconsideration.com/p/direct-consideration-055",
+    "date_seen": "2026-12-21",
+    "salary": null,
+    "notes": "Cohort: BS / MS Internship Salesforce posted its Summer 2027 Intern, Product & Program Management role in San Francisco and New York, listed as full time."
+  },
+  {
+    "company": "Braze",
+    "position": "Braze Application Security Internship",
+    "location": "New York City",
+    "apply_url": "https://job-boards.greenhouse.io/braze/jobs/8494675",
+    "type": "internship",
+    "source": "https://directconsideration.com/p/direct-consideration-055",
+    "date_seen": "2026-12-21",
+    "salary": null,
+    "notes": "Braze posted an Application Security Intern role in New York City."
+  },
+  {
+    "company": "GoFundMe",
+    "position": "GoFundMe 2027 Infrastructure Security Internship",
+    "location": "San Francisco, California",
+    "apply_url": "https://job-boards.greenhouse.io/gofundme/jobs/8380612",
+    "type": "internship",
+    "source": "https://directconsideration.com/p/direct-consideration-055",
+    "date_seen": "2026-12-21",
+    "salary": null,
+    "notes": "GoFundMe posted an Infrastructure Security Intern (2027) role in San Francisco, California."
+  },
+  {
+    "company": "Anthropic",
+    "position": "Anthropic Associate Applied AI Rotational Program",
+    "location": "San Francisco, California",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5446014008",
+    "type": "new_grad",
+    "source": "https://directconsideration.com/p/direct-consideration-055",
+    "date_seen": "2026-12-21",
+    "salary": null,
+    "notes": "Anthropic posted an Associate Applied AI, Rotational Program role in San Francisco, California."
+  },
+  {
+    "company": "SpaceX",
+    "position": "SpaceX Software Engineer",
+    "location": "Palo Alto, California",
+    "apply_url": "https://job-boards.greenhouse.io/spacex/jobs/8986955002",
+    "type": "new_grad",
+    "source": "https://directconsideration.com/p/direct-consideration-055",
+    "date_seen": "2026-12-21",
+    "salary": null,
+    "notes": "SpaceX opened a Software Engineer, Human Data role in Palo Alto, California. Subscribe to Direct Consideration to get the urgent roles, recruiter intel, events, and opportunities worth knowing about as they happen. Know someone prepping for recruiting season? Forward this newsletter"
   }
 ]
