@@ -3567,5 +3567,71 @@
     "date_seen": "2026-12-23",
     "salary": null,
     "notes": "Cohort: Undergraduate Internship, Summer 2027 Salesforce has a full-time research internship with Slack in San Francisco. Subscribe to Direct Consideration to get the urgent roles, recruiter intel, events, and opportunities worth knowing about as they happen. Know someone prepping for recruiting season? Forward this newsletter"
+  },
+  {
+    "company": "Adobe",
+    "position": "Adobe GTM AI Engineer Internship",
+    "location": "San Jose, California",
+    "apply_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509",
+    "type": "internship",
+    "source": "https://directconsideration.com/p/direct-consideration-058",
+    "date_seen": "2026-12-28",
+    "salary": null,
+    "notes": "Cohort: BS / MS Internship Adobe posted a GTM AI Engineer Intern role, based in San Jose, California."
+  },
+  {
+    "company": "Amazon",
+    "position": "Amazon Business Intelligence Engineer Internship",
+    "location": "Seattle with Leo, based in Seattle, Washington",
+    "apply_url": "https://atoz.amazon/en-us/jobs/job/10637154",
+    "type": "internship",
+    "source": "https://directconsideration.com/p/direct-consideration-058",
+    "date_seen": "2026-12-28",
+    "salary": null,
+    "notes": "Amazon has a business intelligence engineering internship in Seattle with Leo, based in Seattle, Washington."
+  },
+  {
+    "company": "BloomEnergy",
+    "position": "BloomEnergy",
+    "location": "San Jose, California",
+    "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Stack-Engineering-Intern_JR-25866",
+    "type": "internship",
+    "source": "https://directconsideration.com/p/direct-consideration-058",
+    "date_seen": "2026-12-28",
+    "salary": null,
+    "notes": "(All) Bloom Energy posted a Stack Engineering Intern role in San Jose, California."
+  },
+  {
+    "company": "Databricks",
+    "position": "Databricks AI Forward Deployed Engineer",
+    "location": "New York City and San Francisco",
+    "apply_url": "https://www.databricks.com/company/careers/professional-services-operations/ai-fde-forward-deployed-engineer-masters-phd-new-grad-2027-8975456002",
+    "type": "new_grad",
+    "source": "https://directconsideration.com/p/direct-consideration-058",
+    "date_seen": "2026-12-28",
+    "salary": null,
+    "notes": "Cohort: Master's / PhD New Grad Databricks is hiring for an AI FDE role for its customer-facing AI team in New York City and San Francisco."
+  },
+  {
+    "company": "Amazon",
+    "position": "Amazon Software Development Engineer",
+    "location": "Software Development Engineer, ML",
+    "apply_url": "https://atoz.amazon/en-us/jobs/job/10637561",
+    "type": "new_grad",
+    "source": "https://directconsideration.com/p/direct-consideration-058",
+    "date_seen": "2026-12-28",
+    "salary": null,
+    "notes": "Amazon posted a Software Development Engineer, ML/Automated Reasoning 2027 New Grad role in Sunnyvale, California, with four other locations listed."
+  },
+  {
+    "company": "Cognitiv",
+    "position": "Cognitiv Software Engineer, ML Infrastructure",
+    "location": "San Mateo",
+    "apply_url": "https://job-boards.greenhouse.io/cognitiv/jobs/4567394009",
+    "type": "new_grad",
+    "source": "https://directconsideration.com/p/direct-consideration-058",
+    "date_seen": "2026-12-28",
+    "salary": null,
+    "notes": "(All Levels) Cognitiv is hiring a new grad software engineer for ML infrastructure in San Mateo. Subscribe to Direct Consideration to get the urgent roles, recruiter intel, events, and opportunities worth knowing about as they happen. Know someone prepping for recruiting season? Forward this newsletter"
   }
 ]
