@@ -3,6 +3,7 @@
 import sys
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
@@ -22,6 +23,22 @@ HTML = """
 
 
 class TestBlogParser(unittest.TestCase):
+    def test_fetch_jobs_uses_publication_date_not_run_date(self):
+        source = """
+        <meta property="article:published_time"
+              content="2026-11-12T17:15:00.000Z">
+        <h2>Example Internship</h2>
+        <p>Example has an internship in Austin, TX.</p>
+        <a href="https://jobs.example/job">Apply to Example →</a>
+        """
+        with patch.object(blog, "fetch_html", return_value=source):
+            job = blog.fetch_jobs("https://directconsideration.com/p/example")[0]
+        self.assertEqual(job["date_seen"], "2026-11-12")
+
+    def test_publication_date_requires_post_metadata(self):
+        with self.assertRaisesRegex(ValueError, "missing article:published_time"):
+            blog.parse_publication_date("<html></html>")
+
     def test_extracts_exact_application_links_and_types(self):
         jobs = blog.parse_post(HTML, "https://directconsideration.com/p/test")
         self.assertEqual(len(jobs), 2)

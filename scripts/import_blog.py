@@ -41,7 +41,8 @@ def main(argv=None) -> int:
     added = duplicate = errors = 0
     for candidate in candidates:
         try:
-            status, reason = jobs.add_job(job_list, candidate, args.date_seen)
+            date_seen = candidate.get("date_seen") or args.date_seen
+            status, reason = jobs.add_job(job_list, candidate, date_seen)
         except ValueError as exc:
             errors += 1
             print(f"ERROR: {candidate.get('apply_url')}: {exc}", file=sys.stderr)

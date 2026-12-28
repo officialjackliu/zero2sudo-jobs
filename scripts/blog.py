@@ -10,9 +10,11 @@ from __future__ import annotations
 import html
 import re
 from dataclasses import dataclass
+from datetime import datetime
 from html.parser import HTMLParser
 from urllib.parse import urljoin
 from urllib.request import Request, urlopen
+from zoneinfo import ZoneInfo
 
 DEFAULT_URL = "https://directconsideration.com/p/direct-consideration-025"
 _LOCATION_RE = re.compile(
@@ -55,6 +57,37 @@ class _PostLinkParser(HTMLParser):
         href = dict(attrs).get("href")
         if href and "/p/" in href:
             self.urls.append(urljoin("https://directconsideration.com", href))
+
+
+class _PublishedTimeParser(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__()
+        self.published_time: str | None = None
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        if tag == "meta":
+            metadata = dict(attrs)
+            if metadata.get("property") == "article:published_time":
+                self.published_time = metadata.get("content")
+
+
+def parse_publication_date(html_text: str) -> str:
+    """Read the article publication date and return its Chicago calendar date."""
+    parser = _PublishedTimeParser()
+    parser.feed(html_text)
+    if not parser.published_time:
+        raise ValueError("blog post is missing article:published_time metadata")
+    try:
+        published = datetime.fromisoformat(
+            parser.published_time.replace("Z", "+00:00")
+        )
+    except ValueError as exc:
+        raise ValueError(
+            f"invalid article:published_time: {parser.published_time!r}"
+        ) from exc
+    if published.tzinfo is not None:
+        published = published.astimezone(ZoneInfo("America/Chicago"))
+    return published.date().isoformat()
 
 
 def discover_posts(html_text: str, base_url: str = "https://directconsideration.com") -> list[str]:
@@ -245,7 +278,12 @@ def parse_post(html_text: str, source_url: str) -> list[dict]:
 
 
 def fetch_jobs(url: str = DEFAULT_URL) -> list[dict]:
-    return parse_post(fetch_html(url), url)
+    html_text = fetch_html(url)
+    publication_date = parse_publication_date(html_text)
+    candidates = parse_post(html_text, url)
+    for candidate in candidates:
+        candidate["date_seen"] = publication_date
+    return candidates
 
 
 def fetch_latest_posts(url: str = "https://directconsideration.com") -> list[str]:
