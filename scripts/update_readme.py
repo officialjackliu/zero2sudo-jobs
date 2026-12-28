@@ -14,10 +14,10 @@ Everything outside those regions is left untouched, so the script is safe
 to run repeatedly (idempotent) and by GitHub Actions.
 
 Table columns (mirroring the speedyapply/2027-SWE-College-Jobs style):
-    Company | Position | Location | Posting | Details | Age
+    Company | Position | Location | Posting | Details | Posted
 
-"Age" is computed from each job's date_seen (days since it was first
-spotted). Jobs are sorted newest first within each section.
+The date is rendered from date_seen as MM-DD-YY. Jobs are sorted newest
+first within each section.
 """
 
 import json
@@ -36,11 +36,9 @@ SECTIONS = (
 )
 
 
-def age_label(date_seen: str, today) -> str:
-    """Days since date_seen, rendered like '0d', '1d', '12d'."""
-    seen = datetime.fromisoformat(date_seen).date()
-    days = max((today - seen).days, 0)
-    return f"{days}d"
+def posted_date_label(date_seen: str) -> str:
+    """Format the source post date as MM-DD-YY."""
+    return datetime.fromisoformat(date_seen).strftime("%m-%d-%y")
 
 
 def apply_cell(job: dict) -> str:
@@ -66,10 +64,10 @@ def escape(text: str) -> str:
     return str(text).replace("|", "\\|").replace("\n", " ")
 
 
-def build_table(jobs: list[dict], today) -> str:
+def build_table(jobs: list[dict]) -> str:
     """Build the Markdown table for one section's jobs."""
     lines = [
-        "| Company | Position | Location | Posting | Details | Age |",
+        "| Company | Position | Location | Posting | Details | Posted |",
         "|---|---|---|---|---|---|",
     ]
     for job in sorted(jobs, key=lambda j: j.get("date_seen", ""), reverse=True):
@@ -78,13 +76,13 @@ def build_table(jobs: list[dict], today) -> str:
         if salary:
             position = f"{position} ({salary})"
         lines.append(
-            "| **{company}** | {position} | {location} | {posting} | {details} | {age} |".format(
+            "| **{company}** | {position} | {location} | {posting} | {details} | {posted} |".format(
                 company=escape(job["company"]),
                 position=escape(position),
                 location=escape(job["location"]),
                 posting=apply_cell(job),
                 details=escape(job.get("notes") or "-"),
-                age=age_label(job["date_seen"], today),
+                posted=posted_date_label(job["date_seen"]),
             )
         )
     if not jobs:
@@ -116,7 +114,7 @@ def main() -> None:
 
     for marker, job_type in SECTIONS:
         section_jobs = [j for j in jobs if j.get("type") == job_type]
-        readme = replace_region(readme, f"JOBS:{marker}", build_table(section_jobs, today))
+        readme = replace_region(readme, f"JOBS:{marker}", build_table(section_jobs))
 
     # Update the "last updated" line, if the marker exists.
     # Use a lambda replacement: a plain "\1" + date string would be
