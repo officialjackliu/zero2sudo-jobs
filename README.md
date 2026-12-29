@@ -2,7 +2,7 @@
 
 A community checklist of software engineering **internships** and **new graduate** roles, sourced from creator [@zero2sudo](https://www.instagram.com/zero2sudo/)'s public stories and [Direct Consideration](https://directconsideration.com/). Built for students who want one simple, checkable list instead of hunting through expiring stories.
 
-> **Last updated:** <!-- LAST_UPDATED -->2026-12-28<!-- /LAST_UPDATED -->
+> **Last updated:** <!-- LAST_UPDATED -->2026-12-29<!-- /LAST_UPDATED -->
 
 ## How to use
 
@@ -17,6 +17,8 @@ A community checklist of software engineering **internships** and **new graduate
 <!-- JOBS:INTERNSHIPS -->
 | Company | Position | Location | Posting | Details | Posted |
 |---|---|---|---|---|---|
+| **Reddit** | Reddit Software Engineering Internship | San Francisco, California | [Apply](https://app.ripplematch.com/v2/public/job/d64a205a) | Cohort: BS / MS Internship Reddit has a 2027 SWE internship open on the Ads side for BS and MS students, based in San Francisco, California. | 12-29-26 |
+| **NVIDIA** | NVIDIA Physical AI Technical Marketing Engineering Internship | Santa Clara, CA | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Physical-AI-Technical-Marketing-Engineering-Intern--Events-and-Program---Fall-2027_JR2028152) | (All) NVIDIA also has a full-time Fall 2027 internship in Santa Clara, CA, for anyone interested in the technical marketing side of Physical AI. | 12-29-26 |
 | **Adobe** | Adobe GTM AI Engineer Internship | San Jose, California | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509) | Cohort: BS / MS Internship Adobe posted a GTM AI Engineer Intern role, based in San Jose, California. | 12-28-26 |
 | **Amazon** | Amazon Business Intelligence Engineer Internship | Seattle with Leo, based in Seattle, Washington | [Apply](https://atoz.amazon/en-us/jobs/job/10637154) | Amazon has a business intelligence engineering internship in Seattle with Leo, based in Seattle, Washington. | 12-28-26 |
 | **BloomEnergy** | BloomEnergy | San Jose, California | [Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Stack-Engineering-Intern_JR-25866) | (All) Bloom Energy posted a Stack Engineering Intern role in San Jose, California. | 12-28-26 |
@@ -304,6 +306,7 @@ A community checklist of software engineering **internships** and **new graduate
 <!-- JOBS:NEW_GRAD -->
 | Company | Position | Location | Posting | Details | Posted |
 |---|---|---|---|---|---|
+| **NVIDIA** | NVIDIA AI Research Scientist | Santa Clara, CA | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Research-Scientist---New-College-Grad-2027_JR2032405) | Cohort: PhD New Grad NVIDIA just posted a full-time AI Research Scientist role in Santa Clara, CA for 2027 new college grads. Watchlist | 12-29-26 |
 | **Databricks** | Databricks AI Forward Deployed Engineer | New York City and San Francisco | [Apply](https://www.databricks.com/company/careers/professional-services-operations/ai-fde-forward-deployed-engineer-masters-phd-new-grad-2027-8975456002) | Cohort: Master's / PhD New Grad Databricks is hiring for an AI FDE role for its customer-facing AI team in New York City and San Francisco. | 12-28-26 |
 | **Amazon** | Amazon Software Development Engineer | Software Development Engineer, ML | [Apply](https://atoz.amazon/en-us/jobs/job/10637561) | Amazon posted a Software Development Engineer, ML/Automated Reasoning 2027 New Grad role in Sunnyvale, California, with four other locations listed. | 12-28-26 |
 | **Cognitiv** | Cognitiv Software Engineer, ML Infrastructure | San Mateo | [Apply](https://job-boards.greenhouse.io/cognitiv/jobs/4567394009) | (All Levels) Cognitiv is hiring a new grad software engineer for ML infrastructure in San Mateo. Subscribe to Direct Consideration to get the urgent roles, recruiter intel, events, and opportunities worth knowing about as they happen. Know someone prepping for recruiting season? Forward this newsletter | 12-28-26 |

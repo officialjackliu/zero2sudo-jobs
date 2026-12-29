@@ -3633,5 +3633,38 @@
     "date_seen": "2026-12-28",
     "salary": null,
     "notes": "(All Levels) Cognitiv is hiring a new grad software engineer for ML infrastructure in San Mateo. Subscribe to Direct Consideration to get the urgent roles, recruiter intel, events, and opportunities worth knowing about as they happen. Know someone prepping for recruiting season? Forward this newsletter"
+  },
+  {
+    "company": "Reddit",
+    "position": "Reddit Software Engineering Internship",
+    "location": "San Francisco, California",
+    "apply_url": "https://app.ripplematch.com/v2/public/job/d64a205a",
+    "type": "internship",
+    "source": "https://directconsideration.com/p/direct-consideration-059",
+    "date_seen": "2026-12-29",
+    "salary": null,
+    "notes": "Cohort: BS / MS Internship Reddit has a 2027 SWE internship open on the Ads side for BS and MS students, based in San Francisco, California."
+  },
+  {
+    "company": "NVIDIA",
+    "position": "NVIDIA Physical AI Technical Marketing Engineering Internship",
+    "location": "Santa Clara, CA",
+    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Physical-AI-Technical-Marketing-Engineering-Intern--Events-and-Program---Fall-2027_JR2028152",
+    "type": "internship",
+    "source": "https://directconsideration.com/p/direct-consideration-059",
+    "date_seen": "2026-12-29",
+    "salary": null,
+    "notes": "(All) NVIDIA also has a full-time Fall 2027 internship in Santa Clara, CA, for anyone interested in the technical marketing side of Physical AI."
+  },
+  {
+    "company": "NVIDIA",
+    "position": "NVIDIA AI Research Scientist",
+    "location": "Santa Clara, CA",
+    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Research-Scientist---New-College-Grad-2027_JR2032405",
+    "type": "new_grad",
+    "source": "https://directconsideration.com/p/direct-consideration-059",
+    "date_seen": "2026-12-29",
+    "salary": null,
+    "notes": "Cohort: PhD New Grad NVIDIA just posted a full-time AI Research Scientist role in Santa Clara, CA for 2027 new college grads. Watchlist"
   }
 ]
